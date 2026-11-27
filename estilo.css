@@ -34,6 +34,7 @@ h3{font-size:1.2rem;margin:30px 0 12px;color:var(--go)}
 .btn-youtube{background:transparent;color:var(--cy);box-shadow:none}
 .btn-gumroad{background:var(--mg);border-color:var(--mg);box-shadow:0 0 18px #ff2bd677;color:#06040f}
 .btn-discord{background:var(--vi);border-color:var(--vi);box-shadow:0 0 18px #8a3dff88;color:#fff}
+.btn-instagram{background:linear-gradient(90deg,var(--mg),var(--vi));border-color:var(--mg);box-shadow:0 0 18px #ff2bd677;color:#fff}
 .btn.off{opacity:.6;box-shadow:none;cursor:default}
 .btn small{font-weight:400}
 .price{color:var(--gr);font-weight:700;letter-spacing:.02em}
