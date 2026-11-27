@@ -1,0 +1,60 @@
+:root{--bg:#07060f;--panel:#110e24;--txt:#e9e6ff;--mut:#a7a1d6;--cy:#00e5ff;--mg:#ff2bd6;--vi:#8a3dff;--go:#ffc400;--gr:#00ff85}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#2a0f5a55,transparent),var(--bg);color:var(--txt);
+  font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:8px;top:8px;background:var(--cy);color:#000;padding:6px 10px;z-index:9}
+a{color:var(--cy)}
+.top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;
+  padding:12px 5vw;background:#07060fe6;backdrop-filter:blur(8px);border-bottom:1px solid #8a3dff55}
+.brand{font-weight:800;font-size:1.3rem;color:var(--mg);text-decoration:none;letter-spacing:.02em;
+  text-shadow:0 0 10px #ff2bd6aa,0 0 26px #8a3dff99}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+nav a{color:var(--mut);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--cy)}
+nav .lang{color:var(--go);font-weight:700}
+main{max-width:1140px;margin:0 auto;padding:0 5vw}
+section{padding:56px 0 8px}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.1;margin:0 0 18px;color:var(--cy);text-shadow:0 0 28px #00e5ff88,0 0 60px #8a3dff88}
+h2{font-size:1.9rem;margin:0 0 12px;color:var(--mg);text-shadow:0 0 16px #ff2bd666}
+h3{font-size:1.2rem;margin:30px 0 12px;color:var(--go)}
+.hero{padding-top:64px;padding-bottom:20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px;
+  align-items:center}
+.hero p{font-size:1.2rem;max-width:42em}
+.hero h1{font-size:clamp(2.2rem,4.4vw,3.3rem)}
+.hero-media{border-radius:14px;overflow:hidden;box-shadow:0 0 34px #8a3dff88;background:var(--panel);aspect-ratio:16/9}
+.hero-media img,.hero-media .video{display:block;width:100%;height:100%;margin:0;border-radius:0}
+.hero-media .video{padding-top:0;box-shadow:none}
+.soon{color:var(--go);font-size:1rem!important;margin:6px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;color:#06040f;
+  background:var(--cy);box-shadow:0 0 18px #00e5ff77;border:2px solid var(--cy)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 0 28px #00e5ffbb}
+.btn-youtube{background:transparent;color:var(--cy);box-shadow:none}
+.btn-gumroad{background:var(--mg);border-color:var(--mg);box-shadow:0 0 18px #ff2bd677;color:#06040f}
+.btn-discord{background:var(--vi);border-color:var(--vi);box-shadow:0 0 18px #8a3dff88;color:#fff}
+.btn.off{opacity:.6;box-shadow:none;cursor:default}
+.btn small{font-weight:400}
+.price{color:var(--gr);font-weight:700;letter-spacing:.02em}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;align-items:start}
+.modes article{background:var(--panel);border-radius:12px;padding:16px 18px;border-left:4px solid var(--cy)}
+.modes h4{margin:0 0 6px;font-size:1.15rem}
+.modes .shot img{display:block;width:100%;height:auto;aspect-ratio:1;margin:0 0 12px;border-radius:10px;background:#07060f}
+.modes p{margin:0;color:var(--mut);font-size:.97rem}
+.c1{border-color:var(--cy)!important}.c1 h4{color:var(--cy)}
+.c2{border-color:var(--mg)!important}.c2 h4{color:var(--mg)}
+.c3{border-color:var(--vi)!important}.c3 h4{color:#b98bff}
+.c4{border-color:var(--go)!important}.c4 h4{color:var(--go)}
+.c5{border-color:var(--gr)!important}.c5 h4{color:var(--gr)}
+.c6{border-color:#ff7a00!important}.c6 h4{color:#ff9a3d}
+.req{padding-left:1.2em}
+.req li{margin:4px 0}
+img{max-width:100%;height:auto;border-radius:12px}
+.aviso{color:var(--mut);font-size:.92rem;margin-top:30px}
+.aviso h2{font-size:1.2rem;color:var(--mut);text-shadow:none}
+footer{margin-top:60px;padding:28px 5vw;text-align:center;color:var(--mut);border-top:1px solid #8a3dff55}
+@media (max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding-top:40px}}
+@media (max-width:560px){section{padding-top:40px}.btn{width:100%;text-align:center}}
+.video{position:relative;padding-top:56.25%;margin:18px 0;border-radius:12px;overflow:hidden;box-shadow:0 0 28px #8a3dff88}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
